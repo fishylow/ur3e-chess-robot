@@ -1,0 +1,16 @@
+{
+  "camera_view": {
+    "source": "EXAMPLE only (a UR3e looking down at a board in front of the base). Record your own camera view: jog the robot until the camera sees the whole board, then store the six actual joint values (e.g. RTDE actual_q) here.",
+    "joints_rad": [-1.2692, -1.21, -1.9543, 3.0512, -1.2833, -2.9904],
+    "joints_deg": [-72.72, -69.33, -111.97, 174.82, -73.53, -171.34],
+    "tcp_pose": [-0.0908, -0.4746, 0.2552, 0.1334, 2.2734, -2.0413],
+    "tcp_pose_units": "x, y, z in m (base frame); rx, ry, rz rotation vector in rad, active TCP of the controller"
+  },
+  "camera_view_high": {
+    "source": "EXAMPLE only: the same view from about 60 mm higher. Select a pose with CAMERA_POSE.",
+    "joints_rad": [-1.2692, -1.2095, -1.7368, 2.8739, -1.2842, -3.0109],
+    "joints_deg": [-72.72, -69.3, -99.51, 164.66, -73.58, -172.51],
+    "tcp_pose": [-0.0908, -0.4751, 0.3137, 0.1203, 2.2361, -2.0876],
+    "tcp_pose_units": "x, y, z in m (base frame); rx, ry, rz rotation vector in rad, active TCP of the controller"
+  }
+}

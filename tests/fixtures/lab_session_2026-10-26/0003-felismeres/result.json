@@ -1,0 +1,12 @@
+{
+ "board": {
+  "status": "not_requested"
+ },
+ "pieces": [],
+ "detected_piece_markers": 0,
+ "input": "0002-kamera/source.png",
+ "input_sha256": "c86810d6b302342d510362dbd9d0ab45cd9c52032baeed8ecace41d0b6038486",
+ "elapsed_seconds": 0.0715761540004678,
+ "opencv": "5.0.0",
+ "robot_ready": false
+}

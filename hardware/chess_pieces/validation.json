@@ -1,0 +1,27 @@
+{
+  "piece_dimensions_mm": [
+    25.0,
+    25.0,
+    55.0
+  ],
+  "recess_mm": [
+    20.0,
+    20.0,
+    2.0
+  ],
+  "body_below_recess_mm": 53.0,
+  "walls_mm": 2.5,
+  "pieces_per_layout": 16,
+  "layout_dimensions_mm": [
+    115,
+    115,
+    55.0
+  ],
+  "gap_mm": 5.0,
+  "piece_volume_mm3": 33575.0,
+  "valid_cad_solid": true,
+  "watertight_consistently_oriented_mesh": true,
+  "three_mf_objects_per_file": 16,
+  "printer_profile_embedded": false,
+  "physical_print_tested": false
+}

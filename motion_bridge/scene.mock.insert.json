@@ -1,0 +1,15 @@
+{
+  "source": "synthetic_test_only",
+  "unit": "m",
+  "frame": "base",
+  "objects": [
+    {"id": "table", "frame": "base", "size_m": [1.2, 1.2, 0.05], "xyz_m": [0, 0, -0.15]},
+    {"id": "board", "frame": "base", "size_m": [0.36, 0.36, 0.01], "xyz_m": [0, -0.45, -0.12]},
+    {"id": "pieces", "frame": "base", "size_m": [0.36, 0.36, 0.055], "xyz_m": [0, -0.45, -0.0875]},
+    {"id": "gripper", "frame": "tool0", "size_m": [0.05, 0.05, 0.15], "xyz_m": [0, 0, 0.085]},
+    {"id": "camera", "frame": "tool0", "size_m": [0.04, 0.04, 0.03], "xyz_m": [0.07, 0, 0.07]},
+    {"id": "red_mount", "frame": "tool0", "size_m": [0.02, 0.04, 0.06], "xyz_m": [0.04, 0, 0.05]}
+  ],
+  "gripper_model": {"source": "synthetic_test_only", "note": "Printed finger extension hardware/gripper_finger/rg2ft_finger_extension (5 x 14 mm plate); stock finger body above it from the datasheet estimate; TCP synthetic", "close_axis": "y", "finger_thickness_m": 0.005, "finger_width_m": 0.014, "finger_height_m": 0.037, "pad_half_height_m": 0.012, "opening_clearance_m": 0.003, "max_opening_m": 0.1, "force_n": 5.0, "grasp_width_tolerance_m": 0.002, "T_tool0_tcp": [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0.24], [0, 0, 0, 1]], "width_offset_m": 0.01, "finger_body": {"thickness_m": 0.019, "width_m": 0.03, "height_m": 0.03, "bottom_above_tcp_m": 0.025}},
+  "piece": {"source": "synthetic_test_only", "size_m": [0.025, 0.025, 0.055], "grip_height_m": 0.035, "position_tolerance_m": 0.002, "square_m": 0.045, "approach_clearance_m": 0.02, "release_gap_m": 0.002, "min_finger_gap_m": 0.003}
+}

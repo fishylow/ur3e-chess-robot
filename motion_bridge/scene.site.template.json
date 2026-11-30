@@ -1,0 +1,17 @@
+{
+  "source": "unmeasured_template",
+  "measurement_id": null,
+  "unit": "m",
+  "frame": "base",
+  "wrist3_range_rad": null,
+  "objects": [
+    {"id": "table", "frame": "base", "size_m": null, "xyz_m": null},
+    {"id": "board", "frame": "base", "size_m": null, "xyz_m": null},
+    {"id": "pieces", "frame": "base", "size_m": null, "xyz_m": null},
+    {"id": "gripper", "frame": "tool0", "size_m": null, "xyz_m": null},
+    {"id": "camera", "frame": "tool0", "size_m": null, "xyz_m": null},
+    {"id": "red_mount", "frame": "tool0", "size_m": null, "xyz_m": null}
+  ],
+  "gripper_model": {"source": "unmeasured_template", "measurement_id": null, "close_axis": null, "finger_thickness_m": null, "finger_width_m": null, "finger_height_m": null, "pad_half_height_m": null, "opening_clearance_m": 0.003, "max_opening_m": 0.1, "force_n": null, "grasp_width_tolerance_m": 0.002, "T_tool0_tcp": null},
+  "piece": {"source": "unmeasured_template", "measurement_id": null, "size_m": null, "grip_height_m": null, "position_tolerance_m": null, "square_m": 0.046, "approach_clearance_m": 0.02, "release_gap_m": 0.002, "min_finger_gap_m": 0.003}
+}

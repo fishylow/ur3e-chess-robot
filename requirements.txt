@@ -1,0 +1,7 @@
+# Panel and vision (Windows or Linux PC). Requires Python >= 3.11.
+opencv-python==4.13.0.92
+numpy>=2,<3
+Pillow>=11,<13
+reportlab>=4,<6        # ChArUco target PDF: python vision/handeye.py --print-target <folder>
+chess==1.11.2
+# Optional: pillow-heif, only for HEIC input images (vision/io_utils.read_image).

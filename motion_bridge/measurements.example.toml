@@ -1,0 +1,55 @@
+# Site measurement sheet for piece moves (input of site_scene.py). Copy it outside the repository or into
+# motion_bridge/site/ (git-ignored), e.g.  cp motion_bridge/measurements.example.toml motion_bridge/site/measurements.toml
+# Measure every `nan` field and replace it (millimetres unless noted). site_scene.py refuses to run while a required
+# field is unfilled or implausible; it never invents a dimension.
+# tool0 = the robot tool flange: origin at the flange centre, z out of the flange (towards the gripper). Identify the
+# x/y axes on the pendant by jogging in the Tool frame, and mark them on the gripper.
+
+measurement_id = "my-site-YYYY-MM-DD"   # identifier of your measurement record (copied into the scene)
+
+[board]
+square_mm = 46.0                  # edge of one square
+# 0 = treat the board top as the table (conservative, nothing to measure). Otherwise: the board thickness, so that
+# side slots (captured pieces) stand on the table plane below the board.
+thickness_mm = 0.0
+# Optional measured rim: the board is then modelled down to the table, with the rim as strips above the playing
+# surface. Both values are required together.
+# rim_width_mm = nan              # rim width outside the playing area
+# rim_height_mm = nan             # rim height above the playing surface
+
+[piece]
+size_mm = [nan, nan, nan]         # width, depth, height of the (square) piece body; check with a caliper
+grip_height_mm = 30.0             # choice: pad centre height above the board (> pad half height, < piece height)
+position_tolerance_mm = 2.0       # choice, < opening clearance: how far off centre a piece may stand
+# opening_clearance_mm = 3.0      # optional choice: opening beyond the piece per side (2.5…10, default 3)
+
+[finger]                          # the fingers as mounted, with a caliper
+close_axis = "?"                  # "x" or "y": the tool0 axis along which the fingers close
+thickness_mm = nan                # one finger's thickness along the closing direction, where it reaches between pieces
+width_mm = nan                    # fingertip width across the closing direction
+height_mm = nan                   # height of the narrow finger part above the fingertip that may reach between pieces
+pad_half_height_mm = nan          # from the fingertip bottom to the centre of the contact pad
+force_n = 10.0                    # choice: grip force (3–40 N)
+width_offset_mm = 0.0             # reported width − actual gap: grip a piece, reported width − caliper width
+
+[tool]                            # bounding boxes in tool0: size and centre (x, y, z); err on the large side
+gripper = { size_mm = [nan, nan, nan], center_mm = [nan, nan, nan] }     # gripper body without the fingers
+camera = { size_mm = [nan, nan, nan], center_mm = [nan, nan, nan] }      # wrist camera
+red_mount = { size_mm = [nan, nan, nan], center_mm = [nan, nan, nan] }   # camera mount bracket, protruding cable included
+
+[pedestal]
+size_mm = [nan, nan, nan]         # box around the robot pedestal; its top is modelled 5 mm below the robot base plane
+
+[walls]
+distance_mm = 500.0               # free space left, right and behind, from the base centre; 0 = no walls modelled
+
+# Optional no-go zone behind the base (away from the board), e.g. for unmodelled equipment there.
+# [back_zone]
+# start_mm = nan                  # from the base centre backwards (60…500)
+# length_mm = nan                 # extent backwards (100…3000)
+# width_mm = nan                  # extent sideways (100…3000)
+# top_mm = nan                    # top of the zone above the robot base plane (0…500)
+
+[wrist3]
+neutral_rad = nan                 # wrist 3 joint value (RTDE joints_rad[5]) with the cables hanging untwisted
+half_range_deg = 150.0            # choice: cable-safe range = neutral ± this

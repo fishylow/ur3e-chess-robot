@@ -1,0 +1,41 @@
+{
+  "valid": false,
+  "method": "OpenCV CALIB_HAND_EYE_PARK",
+  "opencv": "4.13.0",
+  "method_comparison_vs_park": {
+    "TSAI": {"translation_m": 0.0006, "rotation_rad": 0.002},
+    "HORAUD": {"translation_m": 1e-05, "rotation_rad": 0.0001},
+    "ANDREFF": {"translation_m": 0.0015, "rotation_rad": 0.0003},
+    "DANIILIDIS": {"translation_m": 0.0004, "rotation_rad": 0.0015}
+  },
+  "camera_geometry_id": "example-camera-geometry-id",
+  "frame": "tool0",
+  "unit": "m",
+  "T_flange_camera": [
+    [-1.0, 0.0, 0.0, 0.0],
+    [0.0, -0.999391, -0.034899, -0.085],
+    [0.0, -0.034899, 0.999391, 0.052],
+    [0.0, 0.0, 0.0, 1.0]
+  ],
+  "T_base_target": [
+    [1.0, 0.0, 0.0, -0.05],
+    [0.0, -1.0, 0.0, -0.42],
+    [0.0, 0.0, -1.0, -0.11],
+    [0.0, 0.0, 0.0, 1.0]
+  ],
+  "residuals": [
+    {"role": "fit", "image_sha256": "example-fit-1", "translation_error_m": 0.0012, "rotation_error_rad": 0.0021},
+    {"role": "fit", "image_sha256": "example-fit-2", "translation_error_m": 0.0009, "rotation_error_rad": 0.0017},
+    {"role": "fit", "image_sha256": "example-fit-3", "translation_error_m": 0.0015, "rotation_error_rad": 0.0024},
+    {"role": "fit", "image_sha256": "example-fit-4", "translation_error_m": 0.0007, "rotation_error_rad": 0.0012},
+    {"role": "fit", "image_sha256": "example-fit-5", "translation_error_m": 0.0011, "rotation_error_rad": 0.0019},
+    {"role": "check", "image_sha256": "example-check-1", "translation_error_m": 0.0018, "rotation_error_rad": 0.003},
+    {"role": "check", "image_sha256": "example-check-2", "translation_error_m": 0.0014, "rotation_error_rad": 0.0026},
+    {"role": "check", "image_sha256": "example-check-3", "translation_error_m": 0.0036, "rotation_error_rad": 0.0033}
+  ],
+  "fit_count": 5,
+  "check_count": 3,
+  "limits": {"translation_m": 0.003, "rotation_rad": 0.02},
+  "independent_board_accuracy_verified": false,
+  "calibration_id": "example-calibration-id"
+}

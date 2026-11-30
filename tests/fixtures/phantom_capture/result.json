@@ -1,0 +1,1090 @@
+{
+ "board": {
+  "status": "not_requested"
+ },
+ "pieces": [
+  {
+   "id": 1,
+   "corners_px": [
+    [
+     872.3,
+     31.3
+    ],
+    [
+     906.7,
+     31.3
+    ],
+    [
+     906.7,
+     65.7
+    ],
+    [
+     872.3,
+     65.7
+    ]
+   ],
+   "marker_centre_px": [
+    889.5,
+    48.5
+   ],
+   "type": "knight",
+   "color": "black",
+   "score": 0.8823662996292114,
+   "type_margin": 0.1336606740951538,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 2,
+   "corners_px": [
+    [
+     467.3,
+     36.8
+    ],
+    [
+     501.7,
+     36.8
+    ],
+    [
+     501.7,
+     71.2
+    ],
+    [
+     467.3,
+     71.2
+    ]
+   ],
+   "marker_centre_px": [
+    484.5,
+    54.0
+   ],
+   "type": "knight",
+   "color": "black",
+   "score": 0.8671616315841675,
+   "type_margin": 0.12770795822143555,
+   "rotation_deg": 240.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 3,
+   "corners_px": [
+    [
+     634.3,
+     39.8
+    ],
+    [
+     668.7,
+     39.8
+    ],
+    [
+     668.7,
+     74.2
+    ],
+    [
+     634.3,
+     74.2
+    ]
+   ],
+   "marker_centre_px": [
+    651.5,
+    57.0
+   ],
+   "type": "queen",
+   "color": "black",
+   "score": 0.7609361410140991,
+   "type_margin": 0.11079668998718262,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 4,
+   "corners_px": [
+    [
+     378.3,
+     40.8
+    ],
+    [
+     412.7,
+     40.8
+    ],
+    [
+     412.7,
+     75.2
+    ],
+    [
+     378.3,
+     75.2
+    ]
+   ],
+   "marker_centre_px": [
+    395.5,
+    58.0
+   ],
+   "type": "rook",
+   "color": "black",
+   "score": 0.8190319538116455,
+   "type_margin": 0.11670076847076416,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 5,
+   "corners_px": [
+    [
+     793.3,
+     41.8
+    ],
+    [
+     827.7,
+     41.8
+    ],
+    [
+     827.7,
+     76.2
+    ],
+    [
+     793.3,
+     76.2
+    ]
+   ],
+   "marker_centre_px": [
+    810.5,
+    59.0
+   ],
+   "type": "bishop",
+   "color": "black",
+   "score": 0.8585004806518555,
+   "type_margin": 0.1594187617301941,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 6,
+   "corners_px": [
+    [
+     955.3,
+     41.8
+    ],
+    [
+     989.7,
+     41.8
+    ],
+    [
+     989.7,
+     76.2
+    ],
+    [
+     955.3,
+     76.2
+    ]
+   ],
+   "marker_centre_px": [
+    972.5,
+    59.0
+   ],
+   "type": "rook",
+   "color": "black",
+   "score": 0.7961450219154358,
+   "type_margin": 0.08164501190185547,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 7,
+   "corners_px": [
+    [
+     553.8,
+     44.3
+    ],
+    [
+     588.2,
+     44.3
+    ],
+    [
+     588.2,
+     78.7
+    ],
+    [
+     553.8,
+     78.7
+    ]
+   ],
+   "marker_centre_px": [
+    571.0,
+    61.5
+   ],
+   "type": "bishop",
+   "color": "black",
+   "score": 0.9087473154067993,
+   "type_margin": 0.18220293521881104,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 8,
+   "corners_px": [
+    [
+     717.3,
+     44.8
+    ],
+    [
+     751.7,
+     44.8
+    ],
+    [
+     751.7,
+     79.2
+    ],
+    [
+     717.3,
+     79.2
+    ]
+   ],
+   "marker_centre_px": [
+    734.5,
+    62.0
+   ],
+   "type": "king",
+   "color": "black",
+   "score": 0.7678284049034119,
+   "type_margin": 0.07422631978988647,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 9,
+   "corners_px": [
+    [
+     571.8,
+     108.3
+    ],
+    [
+     606.2,
+     108.3
+    ],
+    [
+     606.2,
+     142.7
+    ],
+    [
+     571.8,
+     142.7
+    ]
+   ],
+   "marker_centre_px": [
+    589.0,
+    125.5
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.644949197769165,
+   "type_margin": 0.012935757637023926,
+   "rotation_deg": 105.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 10,
+   "corners_px": [
+    [
+     802.3,
+     119.8
+    ],
+    [
+     836.7,
+     119.8
+    ],
+    [
+     836.7,
+     154.2
+    ],
+    [
+     802.3,
+     154.2
+    ]
+   ],
+   "marker_centre_px": [
+    819.5,
+    137.0
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.9219484329223633,
+   "type_margin": 0.16946756839752197,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 11,
+   "corners_px": [
+    [
+     718.3,
+     121.3
+    ],
+    [
+     752.7,
+     121.3
+    ],
+    [
+     752.7,
+     155.7
+    ],
+    [
+     718.3,
+     155.7
+    ]
+   ],
+   "marker_centre_px": [
+    735.5,
+    138.5
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.9308327436447144,
+   "type_margin": 0.17064744234085083,
+   "rotation_deg": 240.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 12,
+   "corners_px": [
+    [
+     882.8,
+     122.3
+    ],
+    [
+     917.2,
+     122.3
+    ],
+    [
+     917.2,
+     156.7
+    ],
+    [
+     882.8,
+     156.7
+    ]
+   ],
+   "marker_centre_px": [
+    900.0,
+    139.5
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.9106727838516235,
+   "type_margin": 0.15448319911956787,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 13,
+   "corners_px": [
+    [
+     465.8,
+     123.3
+    ],
+    [
+     500.2,
+     123.3
+    ],
+    [
+     500.2,
+     157.7
+    ],
+    [
+     465.8,
+     157.7
+    ]
+   ],
+   "marker_centre_px": [
+    483.0,
+    140.5
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.9091801643371582,
+   "type_margin": 0.1522645354270935,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 14,
+   "corners_px": [
+    [
+     634.8,
+     123.3
+    ],
+    [
+     669.2,
+     123.3
+    ],
+    [
+     669.2,
+     157.7
+    ],
+    [
+     634.8,
+     157.7
+    ]
+   ],
+   "marker_centre_px": [
+    652.0,
+    140.5
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.9252684712409973,
+   "type_margin": 0.1641351580619812,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 15,
+   "corners_px": [
+    [
+     960.8,
+     123.8
+    ],
+    [
+     995.2,
+     123.8
+    ],
+    [
+     995.2,
+     158.2
+    ],
+    [
+     960.8,
+     158.2
+    ]
+   ],
+   "marker_centre_px": [
+    978.0,
+    141.0
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.9304609298706055,
+   "type_margin": 0.1828210949897766,
+   "rotation_deg": 225.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 16,
+   "corners_px": [
+    [
+     369.3,
+     125.3
+    ],
+    [
+     403.7,
+     125.3
+    ],
+    [
+     403.7,
+     159.7
+    ],
+    [
+     369.3,
+     159.7
+    ]
+   ],
+   "marker_centre_px": [
+    386.5,
+    142.5
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.920096755027771,
+   "type_margin": 0.18037289381027222,
+   "rotation_deg": 240.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 17,
+   "corners_px": [
+    [
+     738.8,
+     373.8
+    ],
+    [
+     773.2,
+     373.8
+    ],
+    [
+     773.2,
+     408.2
+    ],
+    [
+     738.8,
+     408.2
+    ]
+   ],
+   "marker_centre_px": [
+    756.0,
+    391.0
+   ],
+   "type": "pawn",
+   "color": "white",
+   "score": 0.9594552516937256,
+   "type_margin": 0.23034554719924927,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 18,
+   "corners_px": [
+    [
+     648.8,
+     375.3
+    ],
+    [
+     683.2,
+     375.3
+    ],
+    [
+     683.2,
+     409.7
+    ],
+    [
+     648.8,
+     409.7
+    ]
+   ],
+   "marker_centre_px": [
+    666.0,
+    392.5
+   ],
+   "type": "queen",
+   "color": "white",
+   "score": 0.7141097187995911,
+   "type_margin": 0.13774091005325317,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 19,
+   "corners_px": [
+    [
+     198.8,
+     532.3
+    ],
+    [
+     233.2,
+     532.3
+    ],
+    [
+     233.2,
+     566.7
+    ],
+    [
+     198.8,
+     566.7
+    ]
+   ],
+   "marker_centre_px": [
+    216.0,
+    549.5
+   ],
+   "type": "pawn",
+   "color": "black",
+   "score": 0.8896840810775757,
+   "type_margin": 0.14663678407669067,
+   "rotation_deg": 240.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 20,
+   "corners_px": [
+    [
+     998.8,
+     534.8
+    ],
+    [
+     1033.2,
+     534.8
+    ],
+    [
+     1033.2,
+     569.2
+    ],
+    [
+     998.8,
+     569.2
+    ]
+   ],
+   "marker_centre_px": [
+    1016.0,
+    552.0
+   ],
+   "type": "pawn",
+   "color": "white",
+   "score": 0.930588960647583,
+   "type_margin": 0.21599829196929932,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 21,
+   "corners_px": [
+    [
+     914.8,
+     541.3
+    ],
+    [
+     949.2,
+     541.3
+    ],
+    [
+     949.2,
+     575.7
+    ],
+    [
+     914.8,
+     575.7
+    ]
+   ],
+   "marker_centre_px": [
+    932.0,
+    558.5
+   ],
+   "type": "pawn",
+   "color": "white",
+   "score": 0.9427497982978821,
+   "type_margin": 0.22136586904525757,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 22,
+   "corners_px": [
+    [
+     831.3,
+     547.8
+    ],
+    [
+     865.7,
+     547.8
+    ],
+    [
+     865.7,
+     582.2
+    ],
+    [
+     831.3,
+     582.2
+    ]
+   ],
+   "marker_centre_px": [
+    848.5,
+    565.0
+   ],
+   "type": "pawn",
+   "color": "white",
+   "score": 0.9029682278633118,
+   "type_margin": 0.17645472288131714,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 23,
+   "corners_px": [
+    [
+     473.3,
+     555.3
+    ],
+    [
+     507.7,
+     555.3
+    ],
+    [
+     507.7,
+     589.7
+    ],
+    [
+     473.3,
+     589.7
+    ]
+   ],
+   "marker_centre_px": [
+    490.5,
+    572.5
+   ],
+   "type": "pawn",
+   "color": "white",
+   "score": 0.9282308220863342,
+   "type_margin": 0.18371379375457764,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 24,
+   "corners_px": [
+    [
+     560.8,
+     556.8
+    ],
+    [
+     595.2,
+     556.8
+    ],
+    [
+     595.2,
+     591.2
+    ],
+    [
+     560.8,
+     591.2
+    ]
+   ],
+   "marker_centre_px": [
+    578.0,
+    574.0
+   ],
+   "type": "pawn",
+   "color": "white",
+   "score": 0.8698450326919556,
+   "type_margin": 0.13398891687393188,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 25,
+   "corners_px": [
+    [
+     375.8,
+     559.8
+    ],
+    [
+     410.2,
+     559.8
+    ],
+    [
+     410.2,
+     594.2
+    ],
+    [
+     375.8,
+     594.2
+    ]
+   ],
+   "marker_centre_px": [
+    393.0,
+    577.0
+   ],
+   "type": "pawn",
+   "color": "white",
+   "score": 0.9080941677093506,
+   "type_margin": 0.17018741369247437,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 26,
+   "corners_px": [
+    [
+     1004.3,
+     621.3
+    ],
+    [
+     1038.7,
+     621.3
+    ],
+    [
+     1038.7,
+     655.7
+    ],
+    [
+     1004.3,
+     655.7
+    ]
+   ],
+   "marker_centre_px": [
+    1021.5,
+    638.5
+   ],
+   "type": "rook",
+   "color": "white",
+   "score": 0.7907820343971252,
+   "type_margin": 0.0807834267616272,
+   "rotation_deg": 60.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 27,
+   "corners_px": [
+    [
+     912.8,
+     627.8
+    ],
+    [
+     947.2,
+     627.8
+    ],
+    [
+     947.2,
+     662.2
+    ],
+    [
+     912.8,
+     662.2
+    ]
+   ],
+   "marker_centre_px": [
+    930.0,
+    645.0
+   ],
+   "type": "knight",
+   "color": "white",
+   "score": 0.8764640092849731,
+   "type_margin": 0.11865228414535522,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 28,
+   "corners_px": [
+    [
+     748.3,
+     632.8
+    ],
+    [
+     782.7,
+     632.8
+    ],
+    [
+     782.7,
+     667.2
+    ],
+    [
+     748.3,
+     667.2
+    ]
+   ],
+   "marker_centre_px": [
+    765.5,
+    650.0
+   ],
+   "type": "king",
+   "color": "white",
+   "score": 0.700901985168457,
+   "type_margin": 0.044170498847961426,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 29,
+   "corners_px": [
+    [
+     836.8,
+     634.3
+    ],
+    [
+     871.2,
+     634.3
+    ],
+    [
+     871.2,
+     668.7
+    ],
+    [
+     836.8,
+     668.7
+    ]
+   ],
+   "marker_centre_px": [
+    854.0,
+    651.5
+   ],
+   "type": "bishop",
+   "color": "white",
+   "score": 0.8994001150131226,
+   "type_margin": 0.17455518245697021,
+   "rotation_deg": 45.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 30,
+   "corners_px": [
+    [
+     566.8,
+     641.8
+    ],
+    [
+     601.2,
+     641.8
+    ],
+    [
+     601.2,
+     676.2
+    ],
+    [
+     566.8,
+     676.2
+    ]
+   ],
+   "marker_centre_px": [
+    584.0,
+    659.0
+   ],
+   "type": "bishop",
+   "color": "white",
+   "score": 0.8663036227226257,
+   "type_margin": 0.15575820207595825,
+   "rotation_deg": 60.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 31,
+   "corners_px": [
+    [
+     474.3,
+     658.3
+    ],
+    [
+     508.7,
+     658.3
+    ],
+    [
+     508.7,
+     692.7
+    ],
+    [
+     474.3,
+     692.7
+    ]
+   ],
+   "marker_centre_px": [
+    491.5,
+    675.5
+   ],
+   "type": "knight",
+   "color": "white",
+   "score": 0.8270833492279053,
+   "type_margin": 0.07477599382400513,
+   "rotation_deg": 30.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  },
+  {
+   "id": 32,
+   "corners_px": [
+    [
+     356.3,
+     674.3
+    ],
+    [
+     390.7,
+     674.3
+    ],
+    [
+     390.7,
+     708.7
+    ],
+    [
+     356.3,
+     708.7
+    ]
+   ],
+   "marker_centre_px": [
+    373.5,
+    691.5
+   ],
+   "type": "pawn",
+   "color": "white",
+   "score": 0.755239725112915,
+   "type_margin": 0.15256130695343018,
+   "rotation_deg": 255.0,
+   "identity_source": "symbol",
+   "duplicate_id": false,
+   "base_position_known": false
+  }
+ ],
+ "detected_piece_markers": 32,
+ "input": "0040-kamera/source.png",
+ "input_sha256": "6da6431ff727e8f1a7805fd589ce3e8b51b104ae11f2d1084b28ad91a944d517",
+ "elapsed_seconds": 0.6100568449983257,
+ "opencv": "4.13.0",
+ "robot_ready": false,
+ "camera_geometry_id": "d1f6f1e19cc7414bbd92a9742d87ec9f057a4d85e987ff9d7a72fd10253fd45a",
+ "metric": {
+  "valid": false,
+  "unit": "m",
+  "frame": "board_a1",
+  "pieces": [],
+  "source": "measured_grid_corners_and_marker_plane_rays",
+  "configuration": {
+   "square_mm": 46.0,
+   "piece_size_mm": [
+    25.0,
+    25.0,
+    55.0
+   ],
+   "marker_height_mm": 53.0,
+   "a1_corner": ""
+  },
+  "robot_valid": false,
+  "camera_geometry_id": "d1f6f1e19cc7414bbd92a9742d87ec9f057a4d85e987ff9d7a72fd10253fd45a",
+  "reason": "No accepted board grid."
+ }
+}

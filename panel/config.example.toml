@@ -1,0 +1,66 @@
+# Chess panel configuration – example values.
+# Copy this file to panel/config.toml (git-ignored) and enter your site values. The panel, panel/lab.py and
+# motion_bridge/site_scene.py read config.toml if it exists, else this file. The addresses are documentation
+# examples (RFC 5737); lengths are in mm.
+
+[camera]
+# camera_server (Intel RealSense D405) on the camera PC.
+base_url = "http://192.0.2.20:8080"
+
+[robot]
+host = "192.0.2.10"
+port = 29999          # Dashboard server: status readout and the network STOP
+script_port = 30002   # secondary interface: gripper stop program, callback check (no motion)
+rtde_port = 30004     # RTDE, read only: hand–eye samples, board touches, safety status line
+model = "ur3e"        # nominal kinematics for the plausibility check of the RTDE flange pose
+
+[gripper]
+# OnRobot compute box (XML-RPC) of the RG2-FT and its tool index (0–2).
+url = "http://192.0.2.30:41414"
+tool_index = 0
+
+[engine]
+# Stockfish executable; empty: STOCKFISH_EXECUTABLE, `stockfish` on PATH, then <repo>/.cache/stockfish*/.
+path = ""
+seconds = 1.0         # analysis time per robot move (s)
+
+[geometry]
+square_mm = 46.0         # edge of one playing square
+marker_height_mm = 53.0  # piece-top insert above the board plane
+# Outer a1 corner of the playing area in the camera image (bottom-left | bottom-right | top-left | top-right),
+# checked by the operator; empty: no metric board result. Also selectable on the Camera tab.
+a1_corner = ""
+
+[calibration]
+# Acceptance limits of the touch board fit (corner residual) and of the camera ↔ touch comparison.
+touch_fit_limit_mm = 4.0
+board_compare_limit_mm = 3.0
+# Closed fingertip of the gripper in the flange frame (tool0, z out of the flange). Board touches use this TCP
+# with the RTDE flange pose, independent of the TCP active on the controller; motion_bridge/site_scene.py uses it
+# for the grasp TCP. Measure it for your gripper and fingers.
+fingertip_tcp_mm = [0.0, 0.0, 200.0]
+# Accepted flange–camera (hand–eye) calibration loaded at start-up, relative to the repository root; empty: none.
+# The example file only shows the format: it is a rejected result (valid: false), so the panel starts without a
+# hand–eye calibration. Compute your own on the Calibration tab (saved in runs/) and copy it to panel/calibration/
+# (git-ignored), then point here to it.
+handeye_file = "panel/calibration/handeye.example.json"
+
+[motion]
+# MoveIt bridge; loopback only. The bearer token comes from the MOTION_TOKEN environment variable
+# (panel/lab.sh panel sets it from the shared token file).
+base_url = "http://127.0.0.1:8081"
+
+[graveyard]
+# Side slots for pieces the robot captures, in columns beside the playing area at the height of the given ranks
+# (9–10: beyond rank 8). Slot names: t<side><column>_<rank>, e.g. th1_8. The robot puts a captured piece on the free
+# slot nearest to its square; slots outside the reach model are skipped.
+side = "h"                # beside the a-file or the h-file
+columns = 3               # 1–4
+first_column_mm = 70.0    # playing-area edge → centre of the first column (45–200)
+column_pitch_mm = 60.0    # column spacing (40–100)
+ranks = [10, 8, 6]        # different ranks 1–10; every second rank leaves room for open fingers
+
+[vision]
+pieces = "symbols"        # piece identity: "symbols" (chess-symbol inserts) or "aruco" (one marker per piece top)
+classifier = "fast"       # symbols: "fast" (matrix classifier) or "full" (template search at any rotation)
+insert_px = 34.4          # edge of a piece-top insert in image pixels, seen from the camera view

@@ -1,0 +1,40 @@
+services:
+  motion:
+    build: .
+    image: ur3e-chess-bridge:jazzy
+    # ROS 2 / MoveIt come from the image; the bridge code is mounted from this folder (no rebuild for code changes).
+    # Every variable is documented in .env.example and README.md; an empty value means the default of config.py.
+    network_mode: host
+    init: true
+    environment:
+      MOTION_TOKEN: "${MOTION_TOKEN:?Set MOTION_TOKEN (at least 24 characters)}"
+      HARDWARE: "${HARDWARE:-mock}"
+      # No default: start.sh refuses real hardware without it (mock launches with 127.0.0.1 itself).
+      ROBOT_IP: "${ROBOT_IP:-}"
+      SCENE_FILE: "${SCENE_FILE:-/opt/bridge/scene.mock.json}"
+      KINEMATICS_FILE: "${KINEMATICS_FILE:-}"
+      HEADLESS: "${HEADLESS:-1}"
+      ROBOT_RECEIVE_TIMEOUT: "${ROBOT_RECEIVE_TIMEOUT:-}"
+      GRIPPER_RPC_URL: "${GRIPPER_RPC_URL:-}"
+      GRIPPER_PATH: "${GRIPPER_PATH:-}"
+      GRIPPER_STATE_PATH: "${GRIPPER_STATE_PATH:-}"
+      GRIPPER_TOOL_INDEX: "${GRIPPER_TOOL_INDEX:-}"
+      GRIPPER_CALLBACK_HOST: "${GRIPPER_CALLBACK_HOST:-}"
+      GRIPPER_CALLBACK_PORT: "${GRIPPER_CALLBACK_PORT:-}"
+      GRIPPER_WIDTH_BIAS_MM: "${GRIPPER_WIDTH_BIAS_MM:-}"
+      PIECE_YAW_DEG: "${PIECE_YAW_DEG:-}"
+      CAMERA_POSE: "${CAMERA_POSE:-}"
+      FREE_MOTION_SCALE: "${FREE_MOTION_SCALE:-}"
+      MAX_PAN_TRAVEL_RAD: "${MAX_PAN_TRAVEL_RAD:-}"
+      MOVE_SCENE_DEBUG: "${MOVE_SCENE_DEBUG:-}"
+      ROS_DOMAIN_ID: "${ROS_DOMAIN_ID:-42}"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+    # Real-time scheduling for the 500 Hz ros2_control loop; without these the controller manager falls back to
+    # normal scheduling ("Could not enable FIFO RT scheduling policy") and its cycle time becomes irregular.
+    cap_add: [SYS_NICE]
+    ulimits:
+      rtprio: 99
+    volumes:
+      - ./site:/site:ro
+      - .:/opt/bridge:ro
+    stop_grace_period: 15s

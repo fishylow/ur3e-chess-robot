@@ -1,0 +1,176 @@
+{
+ "match_id": "5df5af0c1cc4459e9180de1180da7b6e",
+ "white_side_reference": "bottom",
+ "id_mapping": {
+  "15": {
+   "start_square": "a8",
+   "type": "rook",
+   "color": "black"
+  },
+  "25": {
+   "start_square": "b8",
+   "type": "knight",
+   "color": "black"
+  },
+  "10": {
+   "start_square": "c8",
+   "type": "bishop",
+   "color": "black"
+  },
+  "18": {
+   "start_square": "d8",
+   "type": "queen",
+   "color": "black"
+  },
+  "9": {
+   "start_square": "e8",
+   "type": "king",
+   "color": "black"
+  },
+  "28": {
+   "start_square": "f8",
+   "type": "bishop",
+   "color": "black"
+  },
+  "11": {
+   "start_square": "g8",
+   "type": "knight",
+   "color": "black"
+  },
+  "6": {
+   "start_square": "h8",
+   "type": "rook",
+   "color": "black"
+  },
+  "29": {
+   "start_square": "a7",
+   "type": "pawn",
+   "color": "black"
+  },
+  "17": {
+   "start_square": "b7",
+   "type": "pawn",
+   "color": "black"
+  },
+  "19": {
+   "start_square": "c7",
+   "type": "pawn",
+   "color": "black"
+  },
+  "16": {
+   "start_square": "d7",
+   "type": "pawn",
+   "color": "black"
+  },
+  "21": {
+   "start_square": "e7",
+   "type": "pawn",
+   "color": "black"
+  },
+  "3": {
+   "start_square": "f7",
+   "type": "pawn",
+   "color": "black"
+  },
+  "14": {
+   "start_square": "g7",
+   "type": "pawn",
+   "color": "black"
+  },
+  "26": {
+   "start_square": "h7",
+   "type": "pawn",
+   "color": "black"
+  },
+  "5": {
+   "start_square": "a2",
+   "type": "pawn",
+   "color": "white"
+  },
+  "31": {
+   "start_square": "b2",
+   "type": "pawn",
+   "color": "white"
+  },
+  "2": {
+   "start_square": "c2",
+   "type": "pawn",
+   "color": "white"
+  },
+  "32": {
+   "start_square": "d2",
+   "type": "pawn",
+   "color": "white"
+  },
+  "7": {
+   "start_square": "e2",
+   "type": "pawn",
+   "color": "white"
+  },
+  "1": {
+   "start_square": "f2",
+   "type": "pawn",
+   "color": "white"
+  },
+  "27": {
+   "start_square": "g2",
+   "type": "pawn",
+   "color": "white"
+  },
+  "23": {
+   "start_square": "h2",
+   "type": "pawn",
+   "color": "white"
+  },
+  "4": {
+   "start_square": "a1",
+   "type": "rook",
+   "color": "white"
+  },
+  "8": {
+   "start_square": "b1",
+   "type": "knight",
+   "color": "white"
+  },
+  "22": {
+   "start_square": "c1",
+   "type": "bishop",
+   "color": "white"
+  },
+  "24": {
+   "start_square": "d1",
+   "type": "queen",
+   "color": "white"
+  },
+  "12": {
+   "start_square": "e1",
+   "type": "king",
+   "color": "white"
+  },
+  "20": {
+   "start_square": "f1",
+   "type": "bishop",
+   "color": "white"
+  },
+  "13": {
+   "start_square": "g1",
+   "type": "knight",
+   "color": "white"
+  },
+  "30": {
+   "start_square": "h1",
+   "type": "rook",
+   "color": "white"
+  }
+ },
+ "starting_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+ "reference_image_sha256": "66a343afe951e0d2d2bce2b6175042263727044894550e187f8cab392ca22b68",
+ "bootstrap_max_error_squares": 0.1824432080666521,
+ "assumptions": [
+  "Operator confirms standard starting position and white side.",
+  "All marker centres are at equal height, above piece centres.",
+  "Image rows of the reference do not overlap.",
+  "Assignment applies to this match only."
+ ],
+ "robot_ready": false
+}

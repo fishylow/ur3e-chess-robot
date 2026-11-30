@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.cache/
+runs/
+motion_bridge/.env
+motion_bridge/site/
+panel/config.toml
+panel/calibration/*.json
+!panel/calibration/*.example.json
+camera_server/.env

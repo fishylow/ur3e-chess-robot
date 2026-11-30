@@ -1,0 +1,10 @@
+{
+  "squares": [
+    5,
+    7
+  ],
+  "square_m": 0.03,
+  "marker_m": 0.022,
+  "dictionary": "DICT_4X4_100",
+  "opencv": "4.13.0"
+}

@@ -1,0 +1,956 @@
+{
+ "board": {
+  "status": "board_not_found",
+  "method": "square_contours_checker_pattern",
+  "aruco_used": false,
+  "quad_candidates": 73,
+  "robot_ready": false,
+  "best_pattern_score": -1.0
+ },
+ "pieces": [
+  {
+   "id": 1,
+   "corners_px": [
+    [
+     1816.616455078125,
+     703.3700561523438
+    ],
+    [
+     1776.568603515625,
+     734.69287109375
+    ],
+    [
+     1740.8043212890625,
+     702.8348999023438
+    ],
+    [
+     1782.373779296875,
+     673.5101928710938
+    ]
+   ],
+   "marker_centre_px": [
+    1779.0908203125,
+    703.60205078125
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 2,
+   "corners_px": [
+    [
+     2627.578857421875,
+     1181.883544921875
+    ],
+    [
+     2590.589111328125,
+     1223.5989990234375
+    ],
+    [
+     2540.360107421875,
+     1183.716064453125
+    ],
+    [
+     2577.818359375,
+     1142.3402099609375
+    ]
+   ],
+   "marker_centre_px": [
+    2584.086669921875,
+    1182.8846435546875
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 3,
+   "corners_px": [
+    [
+     1066.0,
+     987.0
+    ],
+    [
+     1098.1580810546875,
+     1023.4503173828125
+    ],
+    [
+     1048.9990234375,
+     1060.29833984375
+    ],
+    [
+     1018.0,
+     1024.0
+    ]
+   ],
+   "marker_centre_px": [
+    1057.789306640625,
+    1023.6871337890625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 4,
+   "corners_px": [
+    [
+     2691.687744140625,
+     1027.2508544921875
+    ],
+    [
+     2739.9052734375,
+     1066.8006591796875
+    ],
+    [
+     2703.733154296875,
+     1103.6439208984375
+    ],
+    [
+     2654.453857421875,
+     1064.7672119140625
+    ]
+   ],
+   "marker_centre_px": [
+    2697.445068359375,
+    1065.6156005859375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 5,
+   "corners_px": [
+    [
+     1532.0,
+     721.0
+    ],
+    [
+     1497.209716796875,
+     694.1276245117188
+    ],
+    [
+     1534.0936279296875,
+     662.6576538085938
+    ],
+    [
+     1572.0,
+     688.0
+    ]
+   ],
+   "marker_centre_px": [
+    1533.8258056640625,
+    691.4463500976562
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 6,
+   "corners_px": [
+    [
+     2209.12060546875,
+     1992.480712890625
+    ],
+    [
+     2152.810302734375,
+     2045.8189697265625
+    ],
+    [
+     2104.655029296875,
+     1979.515380859375
+    ],
+    [
+     2160.31982421875,
+     1928.21728515625
+    ]
+   ],
+   "marker_centre_px": [
+    2156.7265625,
+    1986.5081787109375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 7,
+   "corners_px": [
+    [
+     1497.0230712890625,
+     970.8453979492188
+    ],
+    [
+     1459.027587890625,
+     937.4512329101562
+    ],
+    [
+     1502.2197265625,
+     900.1538696289062
+    ],
+    [
+     1539.819580078125,
+     934.0872802734375
+    ]
+   ],
+   "marker_centre_px": [
+    1499.5224609375,
+    935.6343994140625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 8,
+   "corners_px": [
+    [
+     2781.433837890625,
+     957.4119262695312
+    ],
+    [
+     2818.923583984375,
+     924.6298828125
+    ],
+    [
+     2865.581787109375,
+     963.0859985351562
+    ],
+    [
+     2827.43115234375,
+     996.9520263671875
+    ]
+   ],
+   "marker_centre_px": [
+    2823.3427734375,
+    960.5198974609375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 9,
+   "corners_px": [
+    [
+     1632.524658203125,
+     781.7805786132812
+    ],
+    [
+     1660.19482421875,
+     820.7095336914062
+    ],
+    [
+     1615.1290283203125,
+     846.9865112304688
+    ],
+    [
+     1589.0,
+     808.0
+    ]
+   ],
+   "marker_centre_px": [
+    1624.212158203125,
+    814.369140625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 10,
+   "corners_px": [
+    [
+     2022.1578369140625,
+     2171.510009765625
+    ],
+    [
+     1966.4395751953125,
+     2235.483154296875
+    ],
+    [
+     1913.5938720703125,
+     2170.453125
+    ],
+    [
+     1968.4373779296875,
+     2107.90380859375
+    ]
+   ],
+   "marker_centre_px": [
+    1967.6572265625,
+    2171.33740234375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 11,
+   "corners_px": [
+    [
+     2163.715576171875,
+     460.22564697265625
+    ],
+    [
+     2124.461181640625,
+     436.2988586425781
+    ],
+    [
+     2154.683349609375,
+     408.8202209472656
+    ],
+    [
+     2194.447509765625,
+     431.2687683105469
+    ]
+   ],
+   "marker_centre_px": [
+    2159.326904296875,
+    434.15338134765625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 13,
+   "corners_px": [
+    [
+     1845.305908203125,
+     1972.18359375
+    ],
+    [
+     1786.85107421875,
+     2026.419677734375
+    ],
+    [
+     1741.490478515625,
+     1963.47314453125
+    ],
+    [
+     1800.6019287109375,
+     1910.144287109375
+    ]
+   ],
+   "marker_centre_px": [
+    1793.5623779296875,
+    1968.05517578125
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 14,
+   "corners_px": [
+    [
+     1395.76708984375,
+     827.8202514648438
+    ],
+    [
+     1364.9718017578125,
+     793.1427612304688
+    ],
+    [
+     1408.07373046875,
+     762.4935302734375
+    ],
+    [
+     1439.41943359375,
+     797.248046875
+    ]
+   ],
+   "marker_centre_px": [
+    1402.0579833984375,
+    795.1761474609375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 15,
+   "corners_px": [
+    [
+     1997.5081787109375,
+     524.3687744140625
+    ],
+    [
+     2030.1328125,
+     496.0845947265625
+    ],
+    [
+     2068.1650390625,
+     522.8909912109375
+    ],
+    [
+     2033.0,
+     551.0
+    ]
+   ],
+   "marker_centre_px": [
+    2032.2015380859375,
+    523.5860595703125
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 16,
+   "corners_px": [
+    [
+     2599.185546875,
+     1424.362060546875
+    ],
+    [
+     2648.031005859375,
+     1475.5020751953125
+    ],
+    [
+     2602.69189453125,
+     1517.5926513671875
+    ],
+    [
+     2552.702880859375,
+     1466.226318359375
+    ]
+   ],
+   "marker_centre_px": [
+    2600.65283203125,
+    1470.9208984375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 17,
+   "corners_px": [
+    [
+     1915.96484375,
+     645.6277465820312
+    ],
+    [
+     1877.5556640625,
+     618.530517578125
+    ],
+    [
+     1911.9808349609375,
+     588.2192993164062
+    ],
+    [
+     1950.1334228515625,
+     616.9103393554688
+    ]
+   ],
+   "marker_centre_px": [
+    1913.90869140625,
+    617.3219604492188
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 18,
+   "corners_px": [
+    [
+     2170.2998046875,
+     1619.6837158203125
+    ],
+    [
+     2124.524658203125,
+     1671.95556640625
+    ],
+    [
+     2073.777099609375,
+     1621.326416015625
+    ],
+    [
+     2119.99560546875,
+     1571.1409912109375
+    ]
+   ],
+   "marker_centre_px": [
+    2122.1494140625,
+    1621.0267333984375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 19,
+   "corners_px": [
+    [
+     1923.986572265625,
+     406.0786437988281
+    ],
+    [
+     1952.146728515625,
+     436.79595947265625
+    ],
+    [
+     1913.0,
+     457.0
+    ],
+    [
+     1885.0,
+     428.0
+    ]
+   ],
+   "marker_centre_px": [
+    1918.5333251953125,
+    431.9686584472656
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 20,
+   "corners_px": [
+    [
+     2469.2001953125,
+     1604.362060546875
+    ],
+    [
+     2518.173828125,
+     1661.325927734375
+    ],
+    [
+     2468.05908203125,
+     1706.1815185546875
+    ],
+    [
+     2418.951171875,
+     1648.3319091796875
+    ]
+   ],
+   "marker_centre_px": [
+    2468.59619140625,
+    1655.0504150390625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 21,
+   "corners_px": [
+    [
+     1798.45361328125,
+     480.95623779296875
+    ],
+    [
+     1832.9669189453125,
+     507.9367370605469
+    ],
+    [
+     1795.488037109375,
+     536.6740112304688
+    ],
+    [
+     1762.00048828125,
+     510.2085266113281
+    ]
+   ],
+   "marker_centre_px": [
+    1797.2271728515625,
+    508.94384765625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 22,
+   "corners_px": [
+    [
+     1231.899658203125,
+     857.5492553710938
+    ],
+    [
+     1263.1942138671875,
+     892.6910400390625
+    ],
+    [
+     1215.9754638671875,
+     926.2705688476562
+    ],
+    [
+     1184.938720703125,
+     891.5513305664062
+    ]
+   ],
+   "marker_centre_px": [
+    1224.001953125,
+    892.0155029296875
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 23,
+   "corners_px": [
+    [
+     1203.3292236328125,
+     1171.959716796875
+    ],
+    [
+     1151.9422607421875,
+     1211.13037109375
+    ],
+    [
+     1118.4119873046875,
+     1170.30078125
+    ],
+    [
+     1168.6488037109375,
+     1130.4442138671875
+    ]
+   ],
+   "marker_centre_px": [
+    1160.5831298828125,
+    1170.958740234375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 24,
+   "corners_px": [
+    [
+     3018.450439453125,
+     1076.4801025390625
+    ],
+    [
+     2982.707763671875,
+     1111.1229248046875
+    ],
+    [
+     2932.17822265625,
+     1070.70947265625
+    ],
+    [
+     2970.194580078125,
+     1035.1917724609375
+    ]
+   ],
+   "marker_centre_px": [
+    2975.882568359375,
+    1073.3760986328125
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 25,
+   "corners_px": [
+    [
+     1322.8212890625,
+     1089.9130859375
+    ],
+    [
+     1289.9593505859375,
+     1050.87744140625
+    ],
+    [
+     1339.483642578125,
+     1014.0985107421875
+    ],
+    [
+     1372.18505859375,
+     1053.466796875
+    ]
+   ],
+   "marker_centre_px": [
+    1331.1123046875,
+    1052.0889892578125
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 26,
+   "corners_px": [
+    [
+     1949.1171875,
+     1778.3992919921875
+    ],
+    [
+     1996.5003662109375,
+     1723.640380859375
+    ],
+    [
+     2048.677734375,
+     1774.43505859375
+    ],
+    [
+     2000.7452392578125,
+     1830.892822265625
+    ]
+   ],
+   "marker_centre_px": [
+    1998.7601318359375,
+    1776.841796875
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 27,
+   "corners_px": [
+    [
+     1671.0,
+     591.0
+    ],
+    [
+     1702.277099609375,
+     620.5988159179688
+    ],
+    [
+     1661.15869140625,
+     649.3837280273438
+    ],
+    [
+     1628.9713134765625,
+     618.3950805664062
+    ]
+   ],
+   "marker_centre_px": [
+    1665.8516845703125,
+    619.8444213867188
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 28,
+   "corners_px": [
+    [
+     2900.20751953125,
+     1210.2845458984375
+    ],
+    [
+     2859.92822265625,
+     1248.2154541015625
+    ],
+    [
+     2809.85986328125,
+     1204.7286376953125
+    ],
+    [
+     2849.8583984375,
+     1166.1917724609375
+    ]
+   ],
+   "marker_centre_px": [
+    2854.963623046875,
+    1207.3551025390625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 29,
+   "corners_px": [
+    [
+     2450.8291015625,
+     1377.604736328125
+    ],
+    [
+     2405.191650390625,
+     1328.7059326171875
+    ],
+    [
+     2450.225341796875,
+     1290.49658203125
+    ],
+    [
+     2496.03369140625,
+     1337.9803466796875
+    ]
+   ],
+   "marker_centre_px": [
+    2450.56982421875,
+    1333.6968994140625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 30,
+   "corners_px": [
+    [
+     2260.3994140625,
+     1469.010498046875
+    ],
+    [
+     2304.93310546875,
+     1424.2210693359375
+    ],
+    [
+     2353.786376953125,
+     1471.9599609375
+    ],
+    [
+     2309.069580078125,
+     1517.9324951171875
+    ]
+   ],
+   "marker_centre_px": [
+    2307.047119140625,
+    1470.781005859375
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 31,
+   "corners_px": [
+    [
+     2304.4658203125,
+     1854.0426025390625
+    ],
+    [
+     2251.835693359375,
+     1797.0330810546875
+    ],
+    [
+     2300.54296875,
+     1744.88623046875
+    ],
+    [
+     2353.221923828125,
+     1800.72802734375
+    ]
+   ],
+   "marker_centre_px": [
+    2302.5166015625,
+    1799.1724853515625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  },
+  {
+   "id": 32,
+   "corners_px": [
+    [
+     2745.071044921875,
+     1391.7620849609375
+    ],
+    [
+     2690.65673828125,
+     1347.596923828125
+    ],
+    [
+     2727.3681640625,
+     1304.4525146484375
+    ],
+    [
+     2781.970947265625,
+     1347.4095458984375
+    ]
+   ],
+   "marker_centre_px": [
+    2736.2666015625,
+    1347.8052978515625
+   ],
+   "type": null,
+   "color": null,
+   "identity_source": "marker_id_only",
+   "base_position_known": false,
+   "duplicate_id": false
+  }
+ ],
+ "detected_piece_markers": 31,
+ "input_sha256": "f8e548baa50eb2f5fd4a7862cee0c09335bd8ee4a211bfff7b27935781e141ad",
+ "opencv": "5.0.0",
+ "dictionary": "DICT_4X4_50",
+ "accepted_ids": [
+  1,
+  32
+ ],
+ "warnings": [
+  "Top-marker detection, not physical base localisation.",
+  "Unseen markers are not evidence of an empty square.",
+  "Top projection is approximate: pieces extend above the board plane."
+ ],
+ "robot_ready": false
+}

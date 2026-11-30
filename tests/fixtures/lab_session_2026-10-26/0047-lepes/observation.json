@@ -1,0 +1,82 @@
+{
+ "frame": "0046-felismeres/result.json",
+ "image_sha256": "04f2d3fe453190f2a960b9dfe15b0c5cf4d24b2be5661ccee264a286e3fb9bf1",
+ "kind": "move",
+ "observation": {
+  "status": "ambiguous_positions",
+  "positions": {
+   "1": "f2",
+   "2": "c2",
+   "3": "f7",
+   "4": "a1",
+   "5": "a2",
+   "6": "h8",
+   "7": "e4",
+   "8": "b1",
+   "9": "e8",
+   "10": "c8",
+   "11": "g8",
+   "12": "e1",
+   "13": "g1",
+   "14": "g7",
+   "16": "d7",
+   "17": "b7",
+   "18": "d8",
+   "19": "c7",
+   "20": "f1",
+   "21": "e5",
+   "22": "c1",
+   "23": "h2",
+   "24": "d1",
+   "25": "b8",
+   "26": "h7",
+   "27": "g2",
+   "28": "f8",
+   "29": "a7",
+   "30": "h1",
+   "31": "b2",
+   "32": "d2"
+  },
+  "missing_ids": [],
+  "uncertain_ids": [
+   "15"
+  ],
+  "offboard_ids": [],
+  "retired_visible_ids": [],
+  "retired_on_board_ids": [],
+  "collision": false,
+  "registration_inliers": 26,
+  "ransac_threshold_px": 10.348593799796076,
+  "max_snap_error_squares": 0.29324916347951846,
+  "H_piece_top_plane_to_image": [
+   [
+    95.39362952071448,
+    -0.09366511399380577,
+    308.3713719447427
+   ],
+   [
+    1.2671710420172255,
+    85.46509653431069,
+    13.441059931682554
+   ],
+   [
+    0.011211792620190493,
+    -0.004169499540747203,
+    1.0
+   ]
+  ],
+  "position_source": "equal_height_top_plane",
+  "ground_board_detected": true,
+  "robot_ready": false
+ },
+ "move": {
+  "fen_before": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "fen_after": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "state_updated": false,
+  "complete_observation": false,
+  "missing_ids": [
+   "15"
+  ],
+  "status": "uncertain_observation"
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "parameters_mm": {
+    "spigot_d": 23.9,
+    "spigot_len": 3.5,
+    "flange_d": 27.9,
+    "flange_t": 1.5,
+    "screw_hole_d": 1.7,
+    "screw_hole_depth": 5.0,
+    "screw_angles_deg": [
+      45,
+      135,
+      225,
+      315
+    ],
+    "plate_t": 5.0,
+    "plate_w": 14.0,
+    "plate_top": 8.0,
+    "plate_bottom": 52.0,
+    "window_d": 7.0,
+    "window_half_angle_deg": 20.0,
+    "finger_end_r": 15.0,
+    "contact_above_bottom": 12.0
+  },
+  "cadquery": "2.5.2",
+  "solid_valid": true,
+  "solids": 1,
+  "volume_mm3_brep": 6139.895175690217,
+  "volume_mm3_mesh": 6137.906162692602,
+  "mesh_watertight": true,
+  "triangles": 2196,
+  "bounding_box_mm": {
+    "x": [
+      -5.0298164081110155,
+      5.031517313763615
+    ],
+    "y": [
+      -13.951062607219281,
+      13.967323912890727
+    ],
+    "z": [
+      -52.00000010000026,
+      13.963257993938926
+    ]
+  },
+  "planner_geometry_matching_this_part": {
+    "finger_thickness_m": 0.005,
+    "finger_width_m": 0.014,
+    "finger_height_m": 0.037,
+    "pad_half_height_m": 0.012,
+    "width_offset_m": 0.01,
+    "finger_body": {
+      "bottom_above_tcp_m": 0.025
+    },
+    "tcp_below_old_contact_centre_m": 0.04
+  }
+}

@@ -1,0 +1,5 @@
+cadquery==2.5.2
+cadquery-ocp==7.7.2
+matplotlib==3.11.2
+numpy==2.5.4
+Python 3.12.16
